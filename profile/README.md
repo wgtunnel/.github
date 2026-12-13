@@ -12,3 +12,5 @@ WG Tunnel would not be possible without the sponsors that keep it going. Thank y
 </p>
 
 If WG Tunnel is useful to you, please consider [sponsoring the project](https://github.com/sponsors/zaneschepke).
+
+WG Tunnel is an independent project and isn't affiliated with WireGuard, Amnezia, or Tailscale. "WireGuard" is a registered trademark of Jason A. Donenfeld.
